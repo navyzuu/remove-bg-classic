@@ -1,21 +1,21 @@
-# 🎨 Background Remover & Image Editor
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/readme-banner-dark.svg"><img src="docs/readme-banner-light.svg" width="100%" alt="remove-bg-classic: remove photo backgrounds in the browser"></picture></p>
 
 Website untuk menghapus background foto, resize/rescale gambar, dan download hasilnya.
 
-## 🌐 Website
+## Website
 
 - Website : [remove-bg-napuiss.vercel.app](https://remove-bg-napuiss.vercel.app)
 
-## ✨ Fitur
+## Fitur
 
-- 📤 **Upload Gambar** - Drag & drop atau klik untuk upload
-- ✨ **Hapus Background** - Dua mode:
+- **Upload Gambar** - Drag & drop atau klik untuk upload
+- **Hapus Background** - Dua mode:
   - Mode gratis dengan teknik dasar
   - Mode premium menggunakan Remove.bg API (hasil lebih akurat)
-- 📐 **Resize/Rescale** - Ubah ukuran gambar dengan atau tanpa maintain aspect ratio
-- 💾 **Download** - Download hasil dalam format PNG dengan transparansi
+- **Resize/Rescale** - Ubah ukuran gambar dengan atau tanpa maintain aspect ratio
+- **Download** - Download hasil dalam format PNG dengan transparansi
 
-## 🚀 Cara Menggunakan
+## Cara Menggunakan
 
 ### 1. Tanpa API Key (Mode Gratis)
 
@@ -32,13 +32,13 @@ Website untuk menghapus background foto, resize/rescale gambar, dan download has
 3. Upload dan proses gambar seperti biasa
 4. Hasil akan lebih akurat dengan API
 
-## 📋 Persyaratan
+## Persyaratan
 
 - Browser modern (Chrome, Firefox, Edge, Safari)
 - Tidak perlu instalasi atau server
 - Bisa dibuka langsung dari file HTML
 
-## 🔧 Teknologi
+## Teknologi
 
 - HTML5
 - CSS3 (dengan gradient dan animasi modern)
@@ -46,7 +46,7 @@ Website untuk menghapus background foto, resize/rescale gambar, dan download has
 - Canvas API untuk manipulasi gambar
 - Remove.bg API (opsional)
 
-## 📝 Catatan
+## Catatan
 
 - Mode gratis menggunakan teknik dasar (edge detection dan threshold)
 - Untuk hasil terbaik, gunakan Remove.bg API key
@@ -54,14 +54,14 @@ Website untuk menghapus background foto, resize/rescale gambar, dan download has
 - Format output: PNG dengan transparansi
 - Ukuran file maksimal: 10MB
 
-## 🎯 Tips Penggunaan
+## Tips Penggunaan
 
 1. **Untuk hasil terbaik**: Gunakan gambar dengan kontras tinggi antara objek dan background
 2. **Mode gratis**: Cocok untuk gambar dengan background putih/terang
 3. **API mode**: Memberikan hasil lebih akurat untuk semua jenis gambar
 4. **Resize**: Gunakan "Maintain Aspect Ratio" untuk menjaga proporsi gambar
 
-## 📄 Lisensi
+## Lisensi
 
-Project ini bebas digunakan untuk keperluan pribadi dan komersial.
+MIT. Lihat [LICENSE](LICENSE). Bebas dipakai untuk keperluan pribadi dan komersial.
 
